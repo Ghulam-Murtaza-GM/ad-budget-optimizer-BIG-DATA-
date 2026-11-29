@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+matplotlib
+psutil
+pytest
+pyspark   # optional: needed only for the Spark engine (also needs Java 17+)

@@ -1,0 +1,227 @@
+{
+  "budget": 1000000,
+  "horizon_days": 30,
+  "guardrails": {
+    "min_share": 0.05,
+    "max_share": 0.45
+  },
+  "platforms": [
+    {
+      "platform": "Facebook",
+      "share": 0.304,
+      "rupees": 304000.0,
+      "historical_share": 0.2984365689324568,
+      "daily_budget": 10133.333333333334,
+      "past_daily_p5": 4283.7436,
+      "past_daily_p95": 19192.91732,
+      "extrapolates": false,
+      "share_p10": 0.25,
+      "share_p90": 0.375,
+      "exponent_b": 0.6393226243452094,
+      "exponent_ci90": [
+        0.5559125397867017,
+        0.7201845188785616
+      ],
+      "avg_roas_history": 3.010098705651522,
+      "expected_revenue": 912727.4362738942,
+      "marginal_roas": 1.9194976969424369,
+      "at_guardrail": "",
+      "fit_r2": 0.4541907901102372,
+      "cv_wape": 0.3546947850414277,
+      "n_days": 365
+    },
+    {
+      "platform": "Instagram",
+      "share": 0.188,
+      "rupees": 188000.0,
+      "historical_share": 0.25320712282258395,
+      "daily_budget": 6266.666666666667,
+      "past_daily_p5": 3331.67494,
+      "past_daily_p95": 15028.873440000001,
+      "extrapolates": false,
+      "share_p10": 0.14,
+      "share_p90": 0.255,
+      "exponent_b": 0.7228287673345217,
+      "exponent_ci90": [
+        0.6064374075464173,
+        0.8218399718114305
+      ],
+      "avg_roas_history": 2.4309497304618635,
+      "expected_revenue": 499532.07239120733,
+      "marginal_roas": 1.9206178304818908,
+      "at_guardrail": "",
+      "fit_r2": 0.3912549118194897,
+      "cv_wape": 0.45190009431047345,
+      "n_days": 365
+    },
+    {
+      "platform": "Google",
+      "share": 0.408,
+      "rupees": 408000.0,
+      "historical_share": 0.201702365813495,
+      "daily_budget": 13600.0,
+      "past_daily_p5": 2859.4819199999997,
+      "past_daily_p95": 12429.197640000002,
+      "extrapolates": true,
+      "share_p10": 0.31,
+      "share_p90": 0.45,
+      "exponent_b": 0.5762899034659543,
+      "exponent_ci90": [
+        0.5030428585727925,
+        0.650698205797176
+      ],
+      "avg_roas_history": 4.469609655105244,
+      "expected_revenue": 1359144.6374363357,
+      "marginal_roas": 1.9197581664324888,
+      "at_guardrail": "",
+      "fit_r2": 0.45096897551245185,
+      "cv_wape": 0.33040189540521064,
+      "n_days": 365
+    },
+    {
+      "platform": "TikTok",
+      "share": 0.05,
+      "rupees": 50000.0,
+      "historical_share": 0.14982219857331258,
+      "daily_budget": 1666.6666666666667,
+      "past_daily_p5": 1965.506,
+      "past_daily_p95": 9222.736240000002,
+      "extrapolates": true,
+      "share_p10": 0.05,
+      "share_p90": 0.05,
+      "exponent_b": 0.7533380619263075,
+      "exponent_ci90": [
+        0.6218807820474792,
+        0.9051481406153203
+      ],
+      "avg_roas_history": 1.6414010946322235,
+      "expected_revenue": 107837.57245265355,
+      "marginal_roas": 1.6247629566863957,
+      "at_guardrail": "min",
+      "fit_r2": 0.3236574965249881,
+      "cv_wape": 0.6044374666784174,
+      "n_days": 365
+    },
+    {
+      "platform": "YouTube",
+      "share": 0.05,
+      "rupees": 50000.0,
+      "historical_share": 0.09683174385815171,
+      "daily_budget": 1666.6666666666667,
+      "past_daily_p5": 1333.51512,
+      "past_daily_p95": 5845.077780000001,
+      "extrapolates": false,
+      "share_p10": 0.05,
+      "share_p90": 0.05,
+      "exponent_b": 0.7136494314183957,
+      "exponent_ci90": [
+        0.45807462177555375,
+        0.9369353158133295
+      ],
+      "avg_roas_history": 1.2888008445103005,
+      "expected_revenue": 79423.25093426036,
+      "marginal_roas": 1.1336071574127091,
+      "at_guardrail": "min",
+      "fit_r2": 0.12762341261101262,
+      "cv_wape": 0.9920247286898505,
+      "n_days": 365
+    }
+  ],
+  "expected_revenue": 2958664.969488351,
+  "expected_roas": 2.958664969488351,
+  "expected_revenue_p10_p90": [
+    2879738.4033549135,
+    3032113.619218642
+  ],
+  "curves": {
+    "Facebook": {
+      "a": 83.6087555529694,
+      "b": 0.6393226243452094
+    },
+    "Instagram": {
+      "a": 29.98022179124642,
+      "b": 0.7228287673345217
+    },
+    "Google": {
+      "a": 187.9436611775709,
+      "b": 0.5762899034659543
+    },
+    "TikTok": {
+      "a": 13.443351533660453,
+      "b": 0.7533380619263075
+    },
+    "YouTube": {
+      "a": 13.290945480619973,
+      "b": 0.7136494314183957
+    }
+  },
+  "allocation_rs": {
+    "Facebook": 304000.0,
+    "Instagram": 188000.0,
+    "Google": 408000.0,
+    "TikTok": 50000.0,
+    "YouTube": 50000.0
+  },
+  "scored": [
+    {
+      "plan": "Recommended",
+      "Facebook %": 30.4,
+      "Instagram %": 18.8,
+      "Google %": 40.8,
+      "TikTok %": 5.0,
+      "YouTube %": 5.0,
+      "expected_revenue": 2883509.2921406617,
+      "roas": 2.8835092921406615,
+      "pct_of_oracle": 99.61102719762431,
+      "uplift_vs_historical_pct": 4.331160359421604
+    },
+    {
+      "plan": "Historical split",
+      "Facebook %": 29.8,
+      "Instagram %": 25.3,
+      "Google %": 20.2,
+      "TikTok %": 15.0,
+      "YouTube %": 9.7,
+      "expected_revenue": 2763804.487755098,
+      "roas": 2.763804487755098,
+      "pct_of_oracle": 95.47581648134998,
+      "uplift_vs_historical_pct": 0.0
+    },
+    {
+      "plan": "Equal split",
+      "Facebook %": 20.0,
+      "Instagram %": 20.0,
+      "Google %": 20.0,
+      "TikTok %": 20.0,
+      "YouTube %": 20.0,
+      "expected_revenue": 2609302.1890060473,
+      "roas": 2.6093021890060473,
+      "pct_of_oracle": 90.1385239244178,
+      "uplift_vs_historical_pct": -5.59020362813526
+    },
+    {
+      "plan": "Chase best average ROAS",
+      "Facebook %": 40.0,
+      "Instagram %": 5.0,
+      "Google %": 45.0,
+      "TikTok %": 5.0,
+      "YouTube %": 5.0,
+      "expected_revenue": 2844779.9627732392,
+      "roas": 2.8447799627732393,
+      "pct_of_oracle": 98.27311984581549,
+      "uplift_vs_historical_pct": 2.929855399573289
+    },
+    {
+      "plan": "Oracle (knows true curves)",
+      "Facebook %": 38.3,
+      "Instagram %": 18.0,
+      "Google %": 33.7,
+      "TikTok %": 5.0,
+      "YouTube %": 5.0,
+      "expected_revenue": 2894769.156852377,
+      "roas": 2.894769156852377,
+      "pct_of_oracle": 100.0,
+      "uplift_vs_historical_pct": 4.738564890444019
+    }
+  ]
+}
